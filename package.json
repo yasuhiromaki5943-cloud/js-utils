@@ -1,0 +1,11 @@
+{
+  "name": "js-utils",
+  "version": "1.0.0",
+  "description": "A collection of simple JavaScript utility functions",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "keywords": ["utils", "javascript", "utilities"],
+  "license": "MIT"
+}
