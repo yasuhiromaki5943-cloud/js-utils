@@ -1,6 +1,6 @@
 const { describe, it } = require("node:test");
 const assert = require("node:assert/strict");
-const { clamp, capitalize, unique, isNil } = require("../src/index");
+const { clamp, capitalize, unique, isNil, range } = require("../src/index");
 
 describe("clamp", () => {
   it("returns min when value is below range", () => {
@@ -45,5 +45,17 @@ describe("isNil", () => {
   it("returns false for 0 or empty string", () => {
     assert.equal(isNil(0), false);
     assert.equal(isNil(""), false);
+  });
+});
+
+describe("range", () => {
+  it("generates a basic range", () => {
+    assert.deepEqual(range(0, 5), [0, 1, 2, 3, 4]);
+  });
+  it("supports a custom step", () => {
+    assert.deepEqual(range(0, 10, 2), [0, 2, 4, 6, 8]);
+  });
+  it("returns empty array when start >= end", () => {
+    assert.deepEqual(range(5, 0), []);
   });
 });

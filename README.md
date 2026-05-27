@@ -40,6 +40,15 @@ isNil(undefined); // => true
 isNil(0);         // => false
 ```
 
+### `range(start, end, step?)`
+
+Generates an array of numbers from `start` (inclusive) to `end` (exclusive).
+
+```js
+range(0, 5);     // => [0, 1, 2, 3, 4]
+range(0, 10, 2); // => [0, 2, 4, 6, 8]
+```
+
 ## Usage
 
 ```js

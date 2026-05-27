@@ -37,4 +37,19 @@ function isNil(value) {
   return value === null || value === undefined;
 }
 
-module.exports = { clamp, capitalize, unique, isNil };
+/**
+ * Generates an array of numbers from start (inclusive) to end (exclusive).
+ * @param {number} start
+ * @param {number} end
+ * @param {number} [step=1]
+ * @returns {number[]}
+ */
+function range(start, end, step = 1) {
+  const result = [];
+  for (let i = start; i < end; i += step) {
+    result.push(i);
+  }
+  return result;
+}
+
+module.exports = { clamp, capitalize, unique, isNil, range };
